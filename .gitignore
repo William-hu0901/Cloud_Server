@@ -1,0 +1,4 @@
+/api-gateway/target/
+/service-consumer/target/
+/service-provider/target/
+/eureka-server/target/
